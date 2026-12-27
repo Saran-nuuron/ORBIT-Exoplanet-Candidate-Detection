@@ -1,0 +1,2 @@
+Project,Algorithm,Dataset,Training_Samples,Validation_Samples,Testing_Samples,Unique_Test_Stars,Total_Parameters,Best_Epoch,Total_Epochs,Threshold,Accuracy_Percent,Precision_Percent,Recall_Percent,F1_Score_Percent,ROC_AUC,PR_AUC,True_Positives,True_Negatives,False_Positives,False_Negatives
+ORBIT,Dual-Input 1D CNN,NASA Kepler DR24,10305,1421,1574,1499,403969,5,11,0.89556884765625,94.98,91.94,85.56,88.63,0.9856,0.9334,308,1187,27,52
